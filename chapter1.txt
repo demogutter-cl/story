@@ -1,1 +1,1 @@
-this is chapter 1 version 01 for git exercise
+this is chapter 1 secondary test for git exercise
