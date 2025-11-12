@@ -1,1 +1,1 @@
-This is the v01 version of the chapter 3 for git
+This is the secondary V02 of the chapter 3 for git
